@@ -9,7 +9,7 @@ use Spyc;
 
 class EnvFileGenerator
 {
-    private const YAML_VARIABLES = [
+    private const array YAML_VARIABLES = [
         'WebsiteURL',
         'Branch',
         'DBServer',
@@ -31,7 +31,7 @@ class EnvFileGenerator
     /**
      * Maps actual .env keys to template placeholders.
      */
-    private const ENV_TO_TEMPLATE_MAP = [
+    private const array ENV_TO_TEMPLATE_MAP = [
         'SS_BASE_URL' => 'WebsiteURL',
         'SS_DATABASE_SERVER' => 'DBServer',
         'SS_DATABASE_NAME' => 'DBName',
@@ -517,7 +517,7 @@ EOT;
         $firstChar = $value[0];
         $lastChar = $value[$length - 1];
 
-        if (($firstChar === '\'' && $lastChar === '\'') || ($firstChar === '"' && $lastChar === '"')) {
+        if (($firstChar === "'" && $lastChar === "'") || ($firstChar === '"' && $lastChar === '"')) {
             return substr($value, 1, -1);
         }
 
