@@ -8,11 +8,9 @@
 [![License](https://poser.pugx.org/sunnysideup/env-file-generator/license)](https://packagist.org/packages/sunnysideup/env-file-generator)
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/env-file-generator/d/monthly)](https://packagist.org/packages/sunnysideup/env-file-generator)
 
-## Documentation
+## TL;DR
 
--   [Developer Docs](docs/en/INDEX.md)
--   [User Guide](docs/en/userguide.md)
--   [API Docs](http://docs.ssmods.com/sunnysideup/env-file-generator/classes.xhtml)
+Use as you see fit.
 
 ## Requirements
 
